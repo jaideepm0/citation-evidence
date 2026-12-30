@@ -1,0 +1,95 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Citation screening pilot and costs</title><style>
+*{box-sizing:border-box}
+html{background:#fcfbf8;color:#212a29;font:17px/1.55 "Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+body,h1,h2,p{margin:0}main{max-width:1020px;margin:auto;padding:53px 42px 65px}
+header{padding-bottom:18px}h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:normal;line-height:1.14;letter-spacing:-.025em}
+h1{font-size:clamp(38px,5.1vw,57px);letter-spacing:-.043em}header p{color:#485854;max-width:750px;margin-top:12px}
+a{color:#0d5b55;text-decoration:underline;text-decoration-color:#95b6ae;text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:#103e3b;text-decoration-color:currentColor}button,select,summary{cursor:pointer}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid #9d5132;outline-offset:3px}
+.controls{position:sticky;top:0;background:#fcfbf8;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:12px 0;border-bottom:2px solid #294a43}
+button,select,input{border-radius:6px;background:#fff;border:1px solid #bfcbc6;padding:10px 12px;font:inherit;font-size:15px;color:inherit;max-width:100%}button:hover:not(:disabled){background:#eff4f1}button:disabled{opacity:.45;cursor:default}input{flex:1;min-width:140px}#count{color:#53635e;font-size:14px;margin-left:auto;white-space:nowrap}
+#explain{font-size:15px;padding:12px 0;border-bottom:1px solid #cfd5d1;line-height:1.5;color:#364943}
+article{padding:30px 0 32px;border-bottom:1px solid #bcc9c3;scroll-margin-top:90px}
+.meta{font-size:14px;color:#53625f;margin-bottom:8px}.num{font:14px ui-monospace,monospace;color:#596e68;margin-right:12px}.status{color:#904327}
+h2{font-size:clamp(25px,3vw,31px);max-width:910px;text-wrap:pretty}h2 a{color:#153f39;text-decoration:none}h2 a:hover{text-decoration:underline}h2 a::after{content:'↗';padding-left:5px;font:normal 16px Arial;color:#367269;vertical-align:.14em}
+.about{margin-top:10px;max-width:825px;color:#35413f}
+.findings{margin-top:18px}.issue{display:grid;grid-template-columns:23% 1fr;gap:28px;border-top:1px solid #dedfd9;padding:15px 0;font-size:16px}.issue:last-child{padding-bottom:0}
+.where{line-height:1.4;font-size:14px;color:#545e5b}.where strong,.where span{display:block}.where strong{color:#913f21;font-size:15px;font-weight:600;margin-bottom:3px}.issue[data-c=R] strong,.issue[data-c=P] strong{color:#326562}
+.proof{margin-top:7px;display:flex;flex-wrap:wrap;gap:3px 18px;font-size:14px}
+nav{padding:24px 0;display:flex;align-items:center;justify-content:space-between;gap:9px}#page{font-size:14px;color:#43564f}#none{padding:30px 0}details{font-size:14px;color:#43554f;max-width:770px}summary{font-weight:600}details p{margin:.6em 0}.guide{margin:14px 0 0;max-width:none}.guide summary{font-weight:400;color:#235b53}dl{display:grid;grid-template-columns:25% 1fr;gap:12px 22px;padding:14px 0;border-bottom:1px solid #ccd4cf}dt{font-weight:bold}dd{margin:0} @media(max-width:700px){dl{display:block}dt{margin-top:12px}}
+[hidden]{display:none!important}
+@media(max-width:700px){main{padding:28px 20px 40px}header{padding-bottom:10px}header p{font-size:16px}article{padding:22px 0 25px}.controls{gap:8px;position:static}input{flex-basis:100%}input,select{font-size:16px}select{flex:1;min-width:0}.issue{grid-template-columns:1fr;gap:7px;padding:14px 0}.where strong,.where span{display:inline}.where span::before{content:' · '}.about{font-size:16px}.proof{gap:4px 12px}.meta{font-size:13px}.num{margin-right:7px}button{padding:8px}h2{font-size:25px}.findings{margin-top:14px}}
+@media(max-width:420px){#count{width:100%;font-size:13px}select{flex-basis:100%}}
+@media print{html{background:white;font-size:11pt}main{padding:0}.controls,nav,#explain,details,#none{display:none!important}article[hidden],.issue[hidden]{display:block!important}article{break-inside:avoid}h1{font-size:24pt}h2{font-size:17pt}.issue{font-size:10pt}}
+
+main{max-width:1110px;padding-top:0}
+.top,.top div,.line{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.top{padding:20px 0;border-bottom:1px solid #b8c8c2;font-size:15px}
+.top a,.grid a{text-decoration:none}.top a:hover,.grid a:hover b{text-decoration:underline}
+.brand{font:bold 21px Georgia;letter-spacing:-.6px}.brand:before{content:'[ ]';color:#b04426;margin-right:9px}
+header{padding:44px 0 25px}header p{max-width:820px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grid a{display:flex;flex-direction:column;padding:18px 20px;background:white;border:1px solid #d7dfda;border-radius:5px;color:#173e37}
+.grid a:hover{border-color:#3b7167}
+.grid b{font-size:17px}.grid small{font:15px/1.4 Arial;color:#455b56;display:block;margin:6px 0 15px}
+.grid .line{margin-top:auto;gap:12px;font:25px Georgia}
+.line i{flex:1;display:grid;grid-template-columns:repeat(28,1fr);gap:3px}
+.line em{background:#e4ebe7;height:8px;border-radius:1px}.line em.hit{background:#157566}
+.grid b:after{content:'↘';float:right;color:#64827c}
+.key{font-size:14px;color:#50615d;margin-top:12px}
+section.story,#library{margin-top:48px;border-top:2px solid #214b42;padding-top:23px}
+.story h3,.method h2{font:normal 28px/1.2 Georgia;margin:8px 0 14px;letter-spacing:-.02em}
+.case{display:grid;grid-template-columns:1fr 1.4fr;gap:40px;padding:28px 0;border-bottom:1px solid #cbd7d1}
+.case:last-child{border:0;padding-bottom:0}
+.case b,.step{font:bold 13px Arial;color:#99421e;letter-spacing:.06em;text-transform:uppercase}
+.case p{font-size:16px;margin-bottom:10px}.case a{font-size:15px}
+.pair{background:#edf3ef;display:flex;align-items:center;justify-content:space-around;padding:16px 10px;gap:7px;text-align:center;color:#144e46;font:22px Georgia;margin-bottom:12px}
+.pair span:first-child{color:#983e24}.pair small{font:13px Arial;color:#4b615b;display:block;margin-bottom:6px}
+.method{max-width:850px}.method section{border-top:1px solid #bccbc6;padding:25px 0}
+.method p{margin:10px 0}.method label{display:block;margin:10px 0}.method input{width:95px}
+.flow{display:flex;gap:12px;align-items:center;color:#155d51;font-weight:bold;margin:18px 0;flex-wrap:wrap}
+.cost{display:grid;grid-template-columns:130px 1fr 75px;align-items:center;gap:12px;font-size:15px;margin:14px 0}.cost i{background:#137564;height:13px}.cost output{text-align:right}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.top,.top div{gap:10px;flex-wrap:wrap;font-size:14px}.top{padding:14px 0}.grid,.case{grid-template-columns:1fr;gap:10px}.grid a{padding:13px}.grid small{margin-bottom:7px}.case{padding:20px 0}.pair{font-size:18px}header{padding:26px 0 18px}.brand{font-size:19px}.cost{grid-template-columns:105px 1fr 70px}.line i{gap:2px}}
+</style></head><body><main>
+<div class="top"><a class="brand" href="./">Citation Evidence</a><div><a href="./#cases">Cases</a><a href="./#library">All papers</a><a href="pilot.html">Pilot &amp; cost</a></div></div><div class="method"><header><h1>What the checker found</h1>
+<p>We ran a new script on two of the 56 papers. The original collection was assembled separately. These runs test whether software can recover specific findings.</p></header>
+<section><b class="step">Run 1 · 52 seconds</b><h2><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10436578/">Role of irisin in bone diseases</a></h2>
+<p>This review examines a muscle protein’s role in bone health. The script extracted the bibliography from the journal’s structured text.</p>
+<div class="pair"><span><small>References</small>111</span>→<span><small>Linked</small>104</span>+<span><small>Unlinked</small>7</span></div>
+<p><strong>28 entries need review.</strong> The script flagged 21 linked entries and left seven unresolved. For example, reference 41 returned a Crossref lookup error. That alone tells us nothing about whether the work exists.</p>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10436578/#B5">Reference 5</a> lists 2160. The DOI and PMID lead to the same title in <a href="https://openalex.org/W2487961188">OpenAlex</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/27579164/">PubMed</a>. Both give 2016. Smaller year differences can reflect print and online publication dates.</p>
+<p>Reference 64 also triggered a retraction check. The review appeared on 4 August 2023. The <a href="https://pubmed.ncbi.nlm.nih.gov/37868725/">notice</a> followed on 11 October. The dates rule out a retraction already in effect when the review appeared.</p>
+<a href="PMC10436578.json">Inspect all 111 results (JSON)</a></section>
+<section><b class="step">Run 2 · 31 seconds</b><h2><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12252403/">Frost, fire and a savanna plant</a></h2>
+<p>The authors studied how frost and fire affected a plant and its insect visitors.</p>
+<div class="pair"><span><small>References</small>80</span>→<span><small>Linked</small>69</span>+<span><small>Unlinked</small>11</span></div>
+<p><strong>32 entries need review.</strong> A lookup of the revised bibliography alone would miss the original errors. The script followed an indexed correction and extracted two lists from the <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12525550/">authors’ notice</a>. They reported eight altered entries and three nonexistent references (12, 17 and 24). Those numbers refer to the original version. The replacements should be evaluated separately.</p>
+<a href="PMC12252403.json">Inspect all 80 results (JSON)</a></section>
+<section><h2>How these two runs worked</h2>
+<div class="flow">Extract entries → Batch lookups → Compare records → Read notices</div>
+<p>The script preserves the reference text, then groups up to 20 identifiers per request. It queries OpenAlex by DOI and PubMed records through Europe PMC. Crossref provides a fallback when neither resolves a DOI.</p>
+<p>Rules compare titles, dates and identifiers, then check for linked corrections and retractions. Reviewers still need to resolve editions, verify ambiguous matches and read cited passages. The script can miss errors, particularly when PDFs lack clear reference boundaries.</p>
+<a href="https://github.com/jaideepm0/citation-evidence/tree/main/citation-audit">View the skill and scripts</a> · <a href="citation-audit.zip">Download ZIP</a></section>
+<section><h2>Estimated cost per paper</h2>
+<p>OpenAlex reported $0.0006 of usage for six batch requests on the first paper and $0.0004 for four on the second. These are usage values, not invoices. Neither script run called a language model.</p>
+<p>Adjust the assumptions below to estimate reviewer labor. The comparison covers bibliography screening only. It excludes hosting, setup, other API charges and full claim verification.</p>
+<label>Paper <select id="paper"><option>Bone review</option><option>Frost and fire</option></select></label>
+<label>Hourly rate in USD <input type="number" id="rate" min="0" value="30"></label>
+<label>Minutes per entry <input type="number" id="minutes" min="0" step=".25" value="1"></label>
+<label>Extra entries to spot-check <input type="number" id="extra" min="0" value="10"></label>
+<div id="estimate" aria-live="polite"></div>
+<p>Reviewing fewer entries can miss errors. The estimate assumes equal time per entry and excludes time waiting for the script. Actual review time and accuracy have yet to be measured.</p></section></div></main>
+<script>
+const get=id=>document.getElementById(id)
+function draw(){
+ const [total,queue]=get('paper').selectedIndex?[80,32]:[111,28]
+ const amount=id=>Math.max(0,Number(get(id).value)||0)
+ const unit=amount('rate')*amount('minutes')/60
+ const checked=Math.min(total,queue+Math.floor(amount('extra')))
+ const row=(title,n)=>'<div class="cost"><span>'+title+' ('+n+')</span><i style="width:'+100*n/total+'%"></i><strong>$'+(unit*n).toFixed(2)+'</strong></div>'
+ get('estimate').innerHTML=row('Manual',total)+row('Assisted',checked)+'<p>Estimated labor reduction per paper <b>$'+((total-checked)*unit).toFixed(2)+'</b></p>'
+}
+document.oninput=draw;draw()
+</script></body></html>

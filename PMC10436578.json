@@ -1,0 +1,1510 @@
+{
+  "title": "Role of irisin in bone diseases",
+  "format": "JATS XML",
+  "date": "2023-08-04",
+  "summary": {
+    "check": 21,
+    "notice": 0,
+    "status": 1,
+    "unknown": 7,
+    "linked": 104,
+    "total": 111,
+    "limited": 7,
+    "review_entries": 28,
+    "openalex_matches": 104
+  },
+  "run": {
+    "seconds": 52.01,
+    "requests": {
+      "www.ebi.ac.uk": 9,
+      "pmc-oa-opendata.s3.amazonaws.com": 1,
+      "api.openalex.org": 6,
+      "api.crossref.org": 7
+    },
+    "cache_hits": {},
+    "openalex_reported_usd": [
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001
+    ],
+    "title_search": false
+  },
+  "warnings": [],
+  "notices": [],
+  "input": "PMC10436578",
+  "entries": [
+    {
+      "number": "1",
+      "doi": "10.1126/science.289.5484.1508",
+      "year": "2000",
+      "records": [
+        "https://europepmc.org/article/MED/10968781",
+        "https://openalex.org/W2006950202"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "2",
+      "doi": "10.1038/s41574-020-0341-0",
+      "year": "2020",
+      "records": [
+        "https://europepmc.org/article/MED/32286516",
+        "https://openalex.org/W3015204213"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "3",
+      "doi": "10.1007/s11914-014-0209-0",
+      "year": "2014",
+      "records": [
+        "https://europepmc.org/article/MED/24667990",
+        "https://openalex.org/W2010899000"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "4",
+      "doi": "10.1038/nrendo.2012.49",
+      "year": "2012",
+      "records": [
+        "https://europepmc.org/article/MED/22473333",
+        "https://openalex.org/W2117457995"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "5",
+      "doi": "10.1038/bonekey.2016.48",
+      "year": "2160",
+      "records": [
+        "https://europepmc.org/article/MED/27579164",
+        "https://openalex.org/W2487961188"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2160 differs from indexed year(s) 2016. Check online and print dates.",
+          "url": "https://europepmc.org/article/MED/27579164"
+        },
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2160 differs from indexed year(s) 2016. Check online and print dates.",
+          "url": "https://openalex.org/W2487961188"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "6",
+      "doi": "10.1038/bonekey.2012.60",
+      "year": "2012",
+      "records": [
+        "https://europepmc.org/article/MED/23951457",
+        "https://openalex.org/W2074391635"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "7",
+      "doi": "10.1007/s11914-020-00599-y",
+      "year": "2020",
+      "records": [
+        "https://europepmc.org/article/MED/32529456",
+        "https://openalex.org/W3034508206"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "8",
+      "doi": "10.1038/nature10777",
+      "year": "2012",
+      "records": [
+        "https://europepmc.org/article/MED/22237023",
+        "https://openalex.org/W2085397620"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "9",
+      "doi": "10.3390/cells8050451",
+      "year": "2019",
+      "records": [
+        "https://europepmc.org/article/MED/31091695",
+        "https://openalex.org/W2945734689"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "10",
+      "doi": "10.1073/pnas.1516622112",
+      "year": "2015",
+      "records": [
+        "https://europepmc.org/article/MED/26374841",
+        "https://openalex.org/W2179357850"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "11",
+      "doi": "10.3390/ijms21041259",
+      "year": "2020",
+      "records": [
+        "https://europepmc.org/article/MED/32070052",
+        "https://openalex.org/W3006333151"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "12",
+      "doi": "10.1096/fj.202000216r",
+      "year": "2020",
+      "records": [
+        "https://europepmc.org/article/MED/32539174",
+        "https://openalex.org/W3035225369"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "13",
+      "doi": "10.1038/s41598-017-02557-8",
+      "year": "2015",
+      "records": [
+        "https://europepmc.org/article/MED/28588307",
+        "https://openalex.org/W2614146633"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2015 differs from indexed year(s) 2017. Check online and print dates.",
+          "url": "https://europepmc.org/article/MED/28588307"
+        },
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2015 differs from indexed year(s) 2017. Check online and print dates.",
+          "url": "https://openalex.org/W2614146633"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "14",
+      "doi": "10.1371/journal.pone.0060563",
+      "year": "2013",
+      "records": [
+        "https://europepmc.org/article/MED/23593248",
+        "https://openalex.org/W2008675205"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "15",
+      "doi": "10.1016/j.cmet.2013.12.017",
+      "year": "2014",
+      "records": [
+        "https://europepmc.org/article/MED/24506871",
+        "https://openalex.org/W2163644328"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "16",
+      "doi": "10.1186/1476-511x-11-142",
+      "year": "2012",
+      "records": [
+        "https://europepmc.org/article/MED/23107305",
+        "https://openalex.org/W2117258334"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "17",
+      "doi": "10.1016/j.peptides.2013.09.011",
+      "year": "2014",
+      "records": [
+        "https://europepmc.org/article/MED/24096106",
+        "https://openalex.org/W1965385766"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2014 differs from indexed year(s) 2013. Check online and print dates.",
+          "url": "https://europepmc.org/article/MED/24096106"
+        },
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2014 differs from indexed year(s) 2013. Check online and print dates.",
+          "url": "https://openalex.org/W1965385766"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "18",
+      "doi": "10.1016/j.cell.2018.10.025",
+      "year": "2018",
+      "records": [
+        "https://europepmc.org/article/MED/30550785",
+        "https://openalex.org/W2905310978"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "19",
+      "doi": "10.1016/s0092-8674(02)00971-6",
+      "year": "2002",
+      "records": [
+        "https://europepmc.org/article/MED/12297042",
+        "https://openalex.org/W1576773659"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "20",
+      "doi": "10.1242/jcs.111.4.425",
+      "year": "1998",
+      "records": [
+        "https://europepmc.org/article/MED/9443892",
+        "https://openalex.org/W1923175924"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "The title differs from the indexed title.",
+          "url": "https://openalex.org/W1923175924"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "21",
+      "doi": "10.1155/2018/7816806",
+      "year": "2018",
+      "records": [
+        "https://europepmc.org/article/MED/30402097",
+        "https://openalex.org/W2896323318"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "22",
+      "doi": "10.1016/j.jdiacomp.2016.07.020",
+      "year": "2016",
+      "records": [
+        "https://europepmc.org/article/MED/27503404",
+        "https://openalex.org/W2482609051"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "23",
+      "doi": "10.1007/s40519-017-0431-8",
+      "year": "2018",
+      "records": [
+        "https://europepmc.org/article/MED/28933009",
+        "https://openalex.org/W2755054644"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2018 differs from indexed year(s) 2017. Check online and print dates.",
+          "url": "https://openalex.org/W2755054644"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "24",
+      "doi": "10.1055/s-0042-108730",
+      "year": "2016",
+      "records": [
+        "https://europepmc.org/article/MED/27300472",
+        "https://openalex.org/W2439964404"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "25",
+      "doi": "10.1007/s10753-017-0685-3",
+      "year": "2018",
+      "records": [
+        "https://europepmc.org/article/MED/29098483",
+        "https://openalex.org/W2765997892"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2018 differs from indexed year(s) 2017. Check online and print dates.",
+          "url": "https://openalex.org/W2765997892"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "26",
+      "doi": "10.1016/j.molimm.2017.09.014",
+      "year": "2017",
+      "records": [
+        "https://europepmc.org/article/MED/28961497",
+        "https://openalex.org/W2758415037"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "27",
+      "doi": "10.1371/journal.pone.0158038",
+      "year": "2016",
+      "records": [
+        "https://europepmc.org/article/MED/27355581",
+        "https://openalex.org/W2475189633"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "28",
+      "doi": "10.1002/jcp.29894",
+      "year": "2021",
+      "records": [
+        "https://europepmc.org/article/MED/32572964",
+        "https://openalex.org/W3037145231"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2021 differs from indexed year(s) 2020. Check online and print dates.",
+          "url": "https://openalex.org/W3037145231"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "29",
+      "doi": "10.1155/2020/5720360",
+      "year": "2020",
+      "records": [
+        "https://europepmc.org/article/MED/32337258",
+        "https://openalex.org/W3016236964"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "30",
+      "doi": "10.1016/j.coph.2015.03.004",
+      "year": "2015",
+      "records": [
+        "https://europepmc.org/article/MED/25863583",
+        "https://openalex.org/W2087853338"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "31",
+      "doi": "10.1089/gtmb.2015.0170",
+      "year": "2015",
+      "records": [
+        "https://europepmc.org/article/MED/26625129",
+        "https://openalex.org/W2182963924"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "32",
+      "doi": "10.3389/fcell.2021.703670",
+      "year": "2021",
+      "records": [
+        "https://europepmc.org/article/MED/34650969",
+        "https://openalex.org/W3202429170"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "33",
+      "doi": "10.3390/pharmaceutics15020585",
+      "year": "2023",
+      "records": [
+        "https://europepmc.org/article/MED/36839906",
+        "https://openalex.org/W4319971618"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "34",
+      "doi": "10.4331/wjbc.v5.i3.321",
+      "year": "2014",
+      "records": [
+        "https://europepmc.org/article/MED/25225600",
+        "https://openalex.org/W2075420263"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "35",
+      "doi": "10.1254/jphs.09076fp",
+      "year": "2009",
+      "records": [
+        "https://europepmc.org/article/MED/19542681",
+        "https://openalex.org/W2095583907"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "36",
+      "doi": "10.1002/art.23176",
+      "year": "2008",
+      "records": [
+        "https://europepmc.org/article/MED/18163497",
+        "https://openalex.org/W2133915381"
+      ],
+      "flags": [
+        {
+          "category": "Relevance",
+          "level": "check",
+          "detail": "Little vocabulary in common with the abstract. Inspect the full source and citation scope. This does not establish an unsupported claim.",
+          "url": "https://europepmc.org/article/MED/18163497"
+        },
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2008 differs from indexed year(s) 2007. Check online and print dates.",
+          "url": "https://openalex.org/W2133915381"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "37",
+      "doi": "10.1136/ard.2005.041855",
+      "year": "2006",
+      "records": [
+        "https://europepmc.org/article/MED/16249226",
+        "https://openalex.org/W2076213451"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "The title differs from the indexed title.",
+          "url": "https://openalex.org/W2076213451"
+        },
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2006 differs from indexed year(s) 2005. Check online and print dates.",
+          "url": "https://openalex.org/W2076213451"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "38",
+      "doi": "10.1002/jbmr.3944",
+      "year": "2020",
+      "records": [
+        "https://europepmc.org/article/MED/31826311",
+        "https://openalex.org/W2996370310"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2020 differs from indexed year(s) 2019. Check online and print dates.",
+          "url": "https://openalex.org/W2996370310"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "39",
+      "doi": "10.1016/j.bone.2020.115573",
+      "year": "2020",
+      "records": [
+        "https://europepmc.org/article/MED/32768686",
+        "https://openalex.org/W3047304391"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "40",
+      "doi": "10.1038/nrrheum.2010.196",
+      "year": "2010",
+      "records": [
+        "https://europepmc.org/article/MED/21119608",
+        "https://openalex.org/W2038773696"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "41",
+      "doi": "10.3969/j.issn.1671-0770",
+      "year": "2021",
+      "records": [],
+      "flags": [
+        {
+          "category": "Existence",
+          "level": "unknown",
+          "detail": "Unresolved. Request a source or search another index before considering fabrication.",
+          "url": "https://scholar.google.com/scholar?q=Experimental+study+on+the+regulation+of+p38MAPK+pathway+by+irisin-targeted+TDP-43+for+the+relief+of+osteoarthritis"
+        }
+      ],
+      "limitations": [
+        "api.crossref.org HTTP 404"
+      ]
+    },
+    {
+      "number": "42",
+      "doi": "10.3346/jkms.2004.19.4.567",
+      "year": "2004",
+      "records": [
+        "https://europepmc.org/article/MED/15308849",
+        "https://openalex.org/W2172010875"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "43",
+      "doi": "10.3390/ijms18040701",
+      "year": "2017",
+      "records": [
+        "https://europepmc.org/article/MED/28346354",
+        "https://openalex.org/W2600882296"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "44",
+      "doi": "10.3390/cells9061478",
+      "year": "2020",
+      "records": [
+        "https://europepmc.org/article/MED/32560375",
+        "https://openalex.org/W3036075953"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "45",
+      "doi": "10.3390/ijms20246275",
+      "year": "2019",
+      "records": [
+        "https://europepmc.org/article/MED/31842396",
+        "https://openalex.org/W2996365566"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "46",
+      "doi": "10.3892/ijmm.2017.3177",
+      "year": "2017",
+      "records": [
+        "https://europepmc.org/article/MED/29039445",
+        "https://openalex.org/W2763661968"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "47",
+      "doi": "10.3390/ijms22126461",
+      "year": "2021",
+      "records": [
+        "https://europepmc.org/article/MED/34208719",
+        "https://openalex.org/W3173821770"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "48",
+      "doi": "10.1155/2022/5215915",
+      "year": "2022",
+      "records": [
+        "https://europepmc.org/article/MED/35186099",
+        "https://openalex.org/W4211129603"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "49",
+      "doi": "10.1080/10799893.2020.1808675",
+      "year": "2020",
+      "records": [
+        "https://europepmc.org/article/MED/32814473",
+        "https://openalex.org/W3081112033"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "50",
+      "doi": "10.26355/eurrev_202006_21546",
+      "year": "2020",
+      "records": [
+        "https://europepmc.org/article/MED/32572945",
+        "https://openalex.org/W3037271477"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "51",
+      "doi": "10.1016/j.peptides.2021.170688",
+      "year": "2022",
+      "records": [
+        "https://europepmc.org/article/MED/34800756",
+        "https://openalex.org/W3217395975"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2022 differs from indexed year(s) 2021. Check online and print dates.",
+          "url": "https://openalex.org/W3217395975"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "52",
+      "doi": "10.3892/etm.2020.8562",
+      "year": "2020",
+      "records": [
+        "https://europepmc.org/article/MED/32256772",
+        "https://openalex.org/W3007562569"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "53",
+      "doi": "10.3389/fcell.2022.797855",
+      "year": "2022",
+      "records": [
+        "https://europepmc.org/article/MED/35356271",
+        "https://openalex.org/W4220772909"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "54",
+      "doi": "10.1111/jcmm.13826",
+      "year": "2018",
+      "records": [
+        "https://europepmc.org/article/MED/30133133",
+        "https://openalex.org/W2888697801"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "55",
+      "doi": "10.1002/jcp.26460",
+      "year": "2018",
+      "records": [
+        "https://europepmc.org/article/MED/29323710",
+        "https://openalex.org/W2782671784"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "56",
+      "doi": "10.1002/art.41152",
+      "year": "2020",
+      "records": [
+        "https://europepmc.org/article/MED/31696655",
+        "https://openalex.org/W2983001237"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "57",
+      "doi": "10.1186/1471-2474-14-235",
+      "year": "2013",
+      "records": [
+        "https://europepmc.org/article/MED/23937653",
+        "https://openalex.org/W2062459845"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "58",
+      "doi": "10.1126/scitranslmed.aan5372",
+      "year": "2018",
+      "records": [
+        "https://europepmc.org/article/MED/29437147",
+        "https://openalex.org/W2786048393"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "59",
+      "doi": "10.1016/j.joca.2020.03.018",
+      "year": "2020",
+      "records": [
+        "https://europepmc.org/article/MED/32417558",
+        "https://openalex.org/W3025465833"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "60",
+      "doi": "10.1136/annrheumdis-2016-210131",
+      "year": "2016",
+      "records": [
+        "https://europepmc.org/article/MED/27919866",
+        "https://openalex.org/W2560285613"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "61",
+      "doi": "10.1002/art.39025",
+      "year": "2015",
+      "records": [
+        "https://europepmc.org/article/MED/25605458",
+        "https://openalex.org/W1815491304"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "62",
+      "doi": "10.1186/s13395-020-00245-2",
+      "year": "2020",
+      "records": [
+        "https://europepmc.org/article/MED/32933582",
+        "https://openalex.org/W3085948910"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "63",
+      "doi": "10.1016/j.redox.2018.10.019",
+      "year": "2019",
+      "records": [
+        "https://europepmc.org/article/MED/30388684",
+        "https://openalex.org/W2898334602"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2019 differs from indexed year(s) 2018. Check online and print dates.",
+          "url": "https://openalex.org/W2898334602"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "64",
+      "doi": "10.1155/2021/2989974",
+      "year": "2019",
+      "records": [
+        "https://europepmc.org/article/MED/34457111",
+        "https://openalex.org/W3194171624"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2019 differs from indexed year(s) 2021. Check online and print dates.",
+          "url": "https://europepmc.org/article/MED/34457111"
+        },
+        {
+          "category": "Phoenix",
+          "level": "status",
+          "detail": "Retraction followed publication. Review current reliance. Notice date 2023-10-11.",
+          "url": "https://europepmc.org/article/MED/37868725"
+        },
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "The title differs from the indexed title.",
+          "url": "https://openalex.org/W3194171624"
+        },
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2019 differs from indexed year(s) 2021. Check online and print dates.",
+          "url": "https://openalex.org/W3194171624"
+        },
+        {
+          "category": "Phoenix",
+          "level": "status",
+          "detail": "Retraction indexed. Check whether the text acknowledges it.",
+          "url": "https://openalex.org/W3194171624"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "65",
+      "doi": "10.3390/antiox9090810",
+      "year": "2020",
+      "records": [
+        "https://europepmc.org/article/MED/32882839",
+        "https://openalex.org/W3081914921"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "66",
+      "doi": "10.1097/00003086-200003000-00016",
+      "year": "2000",
+      "records": [
+        "https://europepmc.org/article/MED/10738423",
+        "https://openalex.org/W4242687626"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "67",
+      "doi": "10.1111/j.1447-0594.2008.00481.x",
+      "year": "2008",
+      "records": [
+        "https://europepmc.org/article/MED/19149831",
+        "https://openalex.org/W2032395748"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "68",
+      "doi": "10.1002/jcb.28946",
+      "year": "2019",
+      "records": [
+        "https://europepmc.org/article/MED/31106446",
+        "https://openalex.org/W2945445715"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "69",
+      "doi": "10.52547/rbmb.10.1.13",
+      "year": "2021",
+      "records": [
+        "https://europepmc.org/article/MED/34277864",
+        "https://openalex.org/W3161858037"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "70",
+      "doi": "10.6118/jmm.2016.22.2.76",
+      "year": "2016",
+      "records": [
+        "https://europepmc.org/article/MED/27617241",
+        "https://openalex.org/W2516310316"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "71",
+      "doi": "10.1097/gme.0000000000001388",
+      "year": "2019",
+      "records": [
+        "https://europepmc.org/article/MED/31688577",
+        "https://openalex.org/W2968709157"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "72",
+      "doi": "10.1515/med-2020-0215",
+      "year": "2020",
+      "records": [
+        "https://europepmc.org/article/MED/33313413",
+        "https://openalex.org/W3074576280"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "73",
+      "doi": "10.1007/s00774-019-01043-7",
+      "year": "2020",
+      "records": [
+        "https://europepmc.org/article/MED/31494773",
+        "https://openalex.org/W2971809847"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2020 differs from indexed year(s) 2019. Check online and print dates.",
+          "url": "https://openalex.org/W2971809847"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "74",
+      "doi": "10.1155/2021/5570229",
+      "year": "2021",
+      "records": [
+        "https://europepmc.org/article/MED/33997010",
+        "https://openalex.org/W3159834621"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "75",
+      "doi": "10.2337/db21-0573",
+      "year": "2022",
+      "records": [
+        "https://europepmc.org/article/MED/35802043",
+        "https://openalex.org/W4284975083"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "76",
+      "doi": "10.1038/boneres.2016.56",
+      "year": "2016",
+      "records": [
+        "https://europepmc.org/article/MED/28944087",
+        "https://openalex.org/W2589260380"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2016 differs from indexed year(s) 2017. Check online and print dates.",
+          "url": "https://europepmc.org/article/MED/28944087"
+        },
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2016 differs from indexed year(s) 2017. Check online and print dates.",
+          "url": "https://openalex.org/W2589260380"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "77",
+      "doi": "10.1146/annurev.cellbio.20.010403.113126",
+      "year": "2004",
+      "records": [
+        "https://europepmc.org/article/MED/15473860",
+        "https://openalex.org/W2119284420"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "78",
+      "doi": "10.1210/en.2006-1372",
+      "year": "2007",
+      "records": [
+        "https://europepmc.org/article/MED/17395705",
+        "https://openalex.org/W2145122914"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "79",
+      "doi": "10.3877/cma.j.issn.1674",
+      "year": "2019",
+      "records": [],
+      "flags": [
+        {
+          "category": "Existence",
+          "level": "unknown",
+          "detail": "Unresolved. Request a source or search another index before considering fabrication.",
+          "url": "https://scholar.google.com/scholar?q=Effect+of+irisin+on+Sost+gene+expression+and+os-teogenic+differentiation+of+rat+bone+marrow+mesenchymal+stem+cells"
+        }
+      ],
+      "limitations": [
+        "api.crossref.org HTTP 404"
+      ]
+    },
+    {
+      "number": "80",
+      "doi": "10.1016/j.cyto.2020.155292",
+      "year": "2020",
+      "records": [
+        "https://europepmc.org/article/MED/32950809",
+        "https://openalex.org/W3087674038"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "81",
+      "doi": "10.1074/jbc.m114.628313",
+      "year": "2015",
+      "records": [
+        "https://europepmc.org/article/MED/25953900",
+        "https://openalex.org/W601907569"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "82",
+      "doi": "10.1359/jbmr.080325",
+      "year": "2008",
+      "records": [
+        "https://europepmc.org/article/MED/18410224",
+        "https://openalex.org/W2012158163"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "83",
+      "doi": "10.1089/scd.2007.0230",
+      "year": "2008",
+      "records": [
+        "https://europepmc.org/article/MED/18788932",
+        "https://openalex.org/W2024682108"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "84",
+      "doi": "10.1007/s00726-007-0003-8",
+      "year": "2008",
+      "records": [
+        "https://europepmc.org/article/MED/18060526",
+        "https://openalex.org/W2052876167"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2008 differs from indexed year(s) 2007. Check online and print dates.",
+          "url": "https://openalex.org/W2052876167"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "85",
+      "doi": "10.1038/srep18732",
+      "year": "2016",
+      "records": [
+        "https://europepmc.org/article/MED/26738434",
+        "https://openalex.org/W2229994465"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "86",
+      "doi": "10.1111/odi.13307",
+      "year": "2020",
+      "records": [
+        "https://europepmc.org/article/MED/32068933",
+        "https://openalex.org/W3007110144"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "87",
+      "doi": "10.13406/j.cnki.cyxb.002006",
+      "year": "2019",
+      "records": [],
+      "flags": [
+        {
+          "category": "Existence",
+          "level": "unknown",
+          "detail": "Unresolved. Request a source or search another index before considering fabrication.",
+          "url": "https://scholar.google.com/scholar?q=Study+of+osteogenic+differentiation+of+BMSCs+under+the+effect+of+static+and+tensile+forces+by+irisin"
+        }
+      ],
+      "limitations": [
+        "api.crossref.org HTTP 404"
+      ]
+    },
+    {
+      "number": "88",
+      "doi": "10.1016/j.cell.2011.07.030",
+      "year": "2011",
+      "records": [
+        "https://europepmc.org/article/MED/21884931",
+        "https://openalex.org/W2024782183"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "89",
+      "doi": "10.19748/j.cn.kqxf.1009-3761.2020.05.001",
+      "year": "2020",
+      "records": [],
+      "flags": [
+        {
+          "category": "Existence",
+          "level": "unknown",
+          "detail": "Unresolved. Request a source or search another index before considering fabrication.",
+          "url": "https://scholar.google.com/scholar?q=In+vitro+studies+on+the+promotion+of+osteotropic+differentiation+of+aged+mouse+BMSCs+by+activation+of+autophagy+by+irisin"
+        }
+      ],
+      "limitations": [
+        "api.crossref.org HTTP 404"
+      ]
+    },
+    {
+      "number": "90",
+      "doi": "10.1073/pnas.1324290111",
+      "year": "2014",
+      "records": [
+        "https://europepmc.org/article/MED/24912186",
+        "https://openalex.org/W2060424229"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "91",
+      "doi": "10.1016/j.bone.2018.05.013",
+      "year": "2018",
+      "records": [
+        "https://europepmc.org/article/MED/29775761",
+        "https://openalex.org/W2811122291"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "92",
+      "doi": "10.1016/j.ijbiomac.2019.12.028",
+      "year": "2020",
+      "records": [
+        "https://europepmc.org/article/MED/31843619",
+        "https://openalex.org/W2995259075"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2020 differs from indexed year(s) 2019. Check online and print dates.",
+          "url": "https://openalex.org/W2995259075"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "93",
+      "doi": "10.1096/fj.201700983rr",
+      "year": "2018",
+      "records": [
+        "https://europepmc.org/article/MED/29771602",
+        "https://openalex.org/W2804396963"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "94",
+      "doi": "10.7554/elife.58172",
+      "year": "2020",
+      "records": [
+        "https://europepmc.org/article/MED/32780016",
+        "https://openalex.org/W3048962646"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "95",
+      "doi": "10.1016/j.tips.2015.02.001",
+      "year": "2015",
+      "records": [
+        "https://europepmc.org/article/MED/25732812",
+        "https://openalex.org/W2018320089"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "96",
+      "doi": "10.3969/j.issn.1671-6450.2022.01.010",
+      "year": "2022",
+      "records": [],
+      "flags": [
+        {
+          "category": "Existence",
+          "level": "unknown",
+          "detail": "Unresolved. Request a source or search another index before considering fabrication.",
+          "url": "https://scholar.google.com/scholar?q=Correlation+of+serum+activin+A+and+irisin+levels+with+disease+activity%2C+bone+mineral+density+and+skeletal+muscle+mass+in+patients+with+rheumatoid+arth"
+        }
+      ],
+      "limitations": [
+        "api.crossref.org HTTP 404"
+      ]
+    },
+    {
+      "number": "97",
+      "doi": "10.1016/j.sleep.2019.10.021",
+      "year": "2020",
+      "records": [
+        "https://europepmc.org/article/MED/31918120",
+        "https://openalex.org/W2989683359"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2020 differs from indexed year(s) 2019. Check online and print dates.",
+          "url": "https://openalex.org/W2989683359"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "98",
+      "doi": "10.1080/13510002.2022.2031516",
+      "year": "2022",
+      "records": [
+        "https://europepmc.org/article/MED/35094663",
+        "https://openalex.org/W4210726457"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "99",
+      "doi": "10.2741/4273",
+      "year": "2014",
+      "records": [
+        "https://europepmc.org/article/MED/24896342",
+        "https://openalex.org/W2344709965"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "100",
+      "doi": "10.1016/j.jbspin.2017.03.011",
+      "year": "2018",
+      "records": [
+        "https://europepmc.org/article/MED/28408276",
+        "https://openalex.org/W2606527767"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2018 differs from indexed year(s) 2017. Check online and print dates.",
+          "url": "https://openalex.org/W2606527767"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "101",
+      "doi": "10.3760/j.issn.1673-4777.2022.08.023",
+      "year": "2022",
+      "records": [],
+      "flags": [
+        {
+          "category": "Existence",
+          "level": "unknown",
+          "detail": "Unresolved. Request a source or search another index before considering fabrication.",
+          "url": "https://scholar.google.com/scholar?q=Relationship+between+serum+irisin+and+hydrogen+sulfide+levels+and+fracture+healing+after+internal+fixation+with+compression+plates+in+elderly+patients"
+        }
+      ],
+      "limitations": [
+        "api.crossref.org HTTP 404"
+      ]
+    },
+    {
+      "number": "102",
+      "doi": "10.12659/msm.906293",
+      "year": "2017",
+      "records": [
+        "https://europepmc.org/article/MED/28869754",
+        "https://openalex.org/W2752771835"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "103",
+      "doi": "10.3390/ijms221910863",
+      "year": "2021",
+      "records": [
+        "https://europepmc.org/article/MED/34639200",
+        "https://openalex.org/W3206617583"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "104",
+      "doi": "10.3390/ijms24031809",
+      "year": "2023",
+      "records": [
+        "https://europepmc.org/article/MED/36768133",
+        "https://openalex.org/W4316672836"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "105",
+      "doi": "10.3977/j.issn.1005-8478.2022.08.12",
+      "year": "2022",
+      "records": [],
+      "flags": [
+        {
+          "category": "Existence",
+          "level": "unknown",
+          "detail": "Unresolved. Request a source or search another index before considering fabrication.",
+          "url": "https://scholar.google.com/scholar?q=Effect+of+Iris+and+in+vitro+shock+waves+on+fracture+healing+in+devitalized+rats"
+        }
+      ],
+      "limitations": [
+        "api.crossref.org HTTP 404"
+      ]
+    },
+    {
+      "number": "106",
+      "doi": "10.1111/pin.13080",
+      "year": "2021",
+      "records": [
+        "https://europepmc.org/article/MED/33631032",
+        "https://openalex.org/W3132213463"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "107",
+      "doi": "10.1002/cncr.24121",
+      "year": "2009",
+      "records": [
+        "https://europepmc.org/article/MED/19197972",
+        "https://openalex.org/W1988325237"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "108",
+      "doi": "10.1016/j.bone.2016.10.017",
+      "year": "2017",
+      "records": [
+        "https://europepmc.org/article/MED/27760307",
+        "https://openalex.org/W2536732763"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2017 differs from indexed year(s) 2016. Check online and print dates.",
+          "url": "https://openalex.org/W2536732763"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "109",
+      "doi": "10.1007/978-3-319-07323-1_4",
+      "year": "2014",
+      "records": [
+        "https://europepmc.org/article/MED/25070231",
+        "https://openalex.org/W4211062330"
+      ],
+      "flags": [
+        {
+          "category": "Relevance",
+          "level": "check",
+          "detail": "No abstract match for 80%. Inspect the full source and citation scope. This does not establish an unsupported claim.",
+          "url": "https://europepmc.org/article/MED/25070231"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "110",
+      "doi": "10.1089/cbr.2019.2933",
+      "year": "2020",
+      "records": [
+        "https://europepmc.org/article/MED/32073886",
+        "https://openalex.org/W3008108683"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "111",
+      "doi": "10.3892/or.2017.5973",
+      "year": "2017",
+      "records": [
+        "https://europepmc.org/article/MED/29048621",
+        "https://openalex.org/W2755398419"
+      ],
+      "flags": [],
+      "limitations": []
+    }
+  ]
+}

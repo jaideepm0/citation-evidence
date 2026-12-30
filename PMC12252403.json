@@ -1,0 +1,1100 @@
+{
+  "title": "The Effects of Frost and Fire on the Traits, Resources, and Floral Visitors of a Cerrado Plant, and Their Impact on the Plant\u2013Visitor Interaction Network and Fruit Formation",
+  "format": "JATS XML",
+  "date": "2025-09-30",
+  "summary": {
+    "check": 15,
+    "notice": 11,
+    "status": 0,
+    "unknown": 9,
+    "linked": 69,
+    "total": 80,
+    "limited": 0,
+    "review_entries": 32,
+    "openalex_matches": 69
+  },
+  "run": {
+    "seconds": 31.41,
+    "requests": {
+      "www.ebi.ac.uk": 8,
+      "pmc-oa-opendata.s3.amazonaws.com": 1,
+      "api.openalex.org": 4
+    },
+    "cache_hits": {},
+    "openalex_reported_usd": [
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001
+    ],
+    "title_search": false
+  },
+  "warnings": [],
+  "notices": [
+    {
+      "type": "Erratum in",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41095258/"
+    }
+  ],
+  "input": "PMC12252403",
+  "entries": [
+    {
+      "number": "1",
+      "doi": "10.1073/pnas.0903410106",
+      "year": "2009",
+      "records": [
+        "https://europepmc.org/article/MED/19918050",
+        "https://openalex.org/W2151396518"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "2",
+      "doi": "10.4996/fireecology.0701024",
+      "year": "2011",
+      "records": [
+        "https://openalex.org/W2027642249"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "3",
+      "doi": "10.1002/9781119081111.ch11",
+      "year": "2019",
+      "records": [
+        "https://openalex.org/W2971509684"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "4",
+      "doi": "10.1093/aob/mcae033",
+      "year": "2025",
+      "records": [
+        "https://europepmc.org/article/MED/38437644",
+        "https://openalex.org/W4392477522"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2025 differs from indexed year(s) 2024. Check online and print dates.",
+          "url": "https://openalex.org/W4392477522"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "5",
+      "doi": "10.1016/j.baae.2016.02.001",
+      "year": "2016",
+      "records": [
+        "https://openalex.org/W2292327935"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "notice",
+          "detail": "Publisher finding for the earlier reference number. Compare versions before assigning it to the current entry.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12525550/"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "6",
+      "doi": "10.1111/plb.13050",
+      "year": "2019",
+      "records": [
+        "https://europepmc.org/article/MED/31550071",
+        "https://openalex.org/W2976822202"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "7",
+      "doi": "10.1111/1365-2745.13047",
+      "year": "2019",
+      "records": [
+        "https://openalex.org/W2883388023"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2019 differs from indexed year(s) 2018. Check online and print dates.",
+          "url": "https://openalex.org/W2883388023"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "8",
+      "doi": "10.3390/plants12203592",
+      "year": "2023",
+      "records": [
+        "https://europepmc.org/article/MED/37896055",
+        "https://openalex.org/W4387706828"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "The title differs from the indexed title.",
+          "url": "https://europepmc.org/article/MED/37896055"
+        },
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "The title differs from the indexed title.",
+          "url": "https://openalex.org/W4387706828"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "9",
+      "doi": "10.1146/annurev-ecolsys-110316-022919",
+      "year": "2017",
+      "records": [
+        "https://openalex.org/W2620641723"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "10",
+      "doi": "10.1146/annurev.ecolsys.38.091206.095818",
+      "year": "2007",
+      "records": [
+        "https://openalex.org/W2113618723"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "11",
+      "doi": "",
+      "year": "2021",
+      "records": [],
+      "flags": [
+        {
+          "category": "Existence",
+          "level": "unknown",
+          "detail": "Unresolved. Request a source or search another index before considering fabrication.",
+          "url": "https://scholar.google.com/scholar?q=Pollination+ecology%3A+Natural+history%2C+perspectives+and+future+directions"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "12",
+      "doi": "10.3732/apps.1600133",
+      "year": "2017",
+      "records": [
+        "https://europepmc.org/article/MED/28690930",
+        "https://openalex.org/W2623666196"
+      ],
+      "flags": [
+        {
+          "category": "Fabricated",
+          "level": "notice",
+          "detail": "Publisher finding for the earlier reference number. Compare versions before assigning it to the current entry.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12525550/"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "13",
+      "doi": "10.1111/evo.13639",
+      "year": "2018",
+      "records": [
+        "https://europepmc.org/article/MED/30411337",
+        "https://openalex.org/W2899680050"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "14",
+      "doi": "10.1086/595752",
+      "year": "2009",
+      "records": [
+        "https://europepmc.org/article/MED/19119876",
+        "https://openalex.org/W2017471269"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "15",
+      "doi": "10.1038/s41598-018-27725-2",
+      "year": "2018",
+      "records": [
+        "https://europepmc.org/article/MED/29925965",
+        "https://openalex.org/W2808477013"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "notice",
+          "detail": "Publisher finding for the earlier reference number. Compare versions before assigning it to the current entry.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12525550/"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "16",
+      "doi": "10.1007/s11258-022-01275-0",
+      "year": "2022",
+      "records": [
+        "https://openalex.org/W4309534196"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "17",
+      "doi": "10.1016/j.aspen.2022.101882",
+      "year": "2022",
+      "records": [
+        "https://openalex.org/W4210640775"
+      ],
+      "flags": [
+        {
+          "category": "Fabricated",
+          "level": "notice",
+          "detail": "Publisher finding for the earlier reference number. Compare versions before assigning it to the current entry.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12525550/"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "18",
+      "doi": "10.1016/j.tree.2023.12.005",
+      "year": "2024",
+      "records": [
+        "https://europepmc.org/article/MED/38262775",
+        "https://openalex.org/W4391108469"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "notice",
+          "detail": "Publisher finding for the earlier reference number. Compare versions before assigning it to the current entry.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12525550/"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "19",
+      "doi": "10.1111/ele.12342",
+      "year": "2014",
+      "records": [
+        "https://europepmc.org/article/MED/25167890",
+        "https://openalex.org/W2133324718"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "20",
+      "doi": "10.1007/s00442-017-4019-9",
+      "year": "2018",
+      "records": [
+        "https://europepmc.org/article/MED/29197973",
+        "https://openalex.org/W2775794839"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2018 differs from indexed year(s) 2017. Check online and print dates.",
+          "url": "https://openalex.org/W2775794839"
+        },
+        {
+          "category": "Metadata",
+          "level": "notice",
+          "detail": "Publisher finding for the earlier reference number. Compare versions before assigning it to the current entry.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12525550/"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "21",
+      "doi": "10.1007/s00442-024-05619-7",
+      "year": "2024",
+      "records": [
+        "https://europepmc.org/article/MED/39269629",
+        "https://openalex.org/W4402522849"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "22",
+      "doi": "10.1007/s13592-022-00923-8",
+      "year": "2022",
+      "records": [
+        "https://openalex.org/W4220974864"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "23",
+      "doi": "10.1002/bes2.1779",
+      "year": "2020",
+      "records": [
+        "https://openalex.org/W3090248620"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "notice",
+          "detail": "Publisher finding for the earlier reference number. Compare versions before assigning it to the current entry.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12525550/"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "24",
+      "doi": "10.1890/080216",
+      "year": "2011",
+      "records": [
+        "https://openalex.org/W2075339452"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2011 differs from indexed year(s) 2010. Check online and print dates.",
+          "url": "https://openalex.org/W2075339452"
+        },
+        {
+          "category": "Fabricated",
+          "level": "notice",
+          "detail": "Publisher finding for the earlier reference number. Compare versions before assigning it to the current entry.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12525550/"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "25",
+      "doi": "10.1002/ecs2.2616",
+      "year": "2019",
+      "records": [
+        "https://europepmc.org/article/MED/34853712",
+        "https://openalex.org/W2917072448"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "26",
+      "doi": "10.1007/s40415-016-0304-9",
+      "year": "2016",
+      "records": [
+        "https://openalex.org/W2461158020"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "notice",
+          "detail": "Publisher finding for the earlier reference number. Compare versions before assigning it to the current entry.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12525550/"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "27",
+      "doi": "10.1126/science.1215320",
+      "year": "2012",
+      "records": [
+        "https://europepmc.org/article/MED/22442482",
+        "https://openalex.org/W2073598740"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "notice",
+          "detail": "Publisher finding for the earlier reference number. Compare versions before assigning it to the current entry.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12525550/"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "28",
+      "doi": "10.1111/1365-2656.12731",
+      "year": "2017",
+      "records": [
+        "https://europepmc.org/article/MED/28696537",
+        "https://openalex.org/W2735595097"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "29",
+      "doi": "",
+      "year": "2021",
+      "records": [],
+      "flags": [
+        {
+          "category": "Existence",
+          "level": "unknown",
+          "detail": "Unresolved. Request a source or search another index before considering fabrication.",
+          "url": "https://scholar.google.com/scholar?q=Climate+Change+2021%3A+The+Physical+Science+Basis"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "30",
+      "doi": "10.1111/ddi.12878",
+      "year": "2019",
+      "records": [
+        "https://openalex.org/W2904009897"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2019 differs from indexed year(s) 2018. Check online and print dates.",
+          "url": "https://openalex.org/W2904009897"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "31",
+      "doi": "",
+      "year": "2005",
+      "records": [],
+      "flags": [
+        {
+          "category": "Existence",
+          "level": "unknown",
+          "detail": "Unresolved. Request a source or search another index before considering fabrication.",
+          "url": "https://scholar.google.com/scholar?q=January.+Fire%2C+ecosystems%2C+and+people%3A+A+preliminary+assessment+of+fire+as+a+global+conservation+issue"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "32",
+      "doi": "10.1086/665973",
+      "year": "2012",
+      "records": [
+        "https://openalex.org/W2025162746"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "33",
+      "doi": "10.1111/1365-2745.13456",
+      "year": "2018",
+      "records": [
+        "https://openalex.org/W3037449398"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2018 differs from indexed year(s) 2020. Check online and print dates.",
+          "url": "https://openalex.org/W3037449398"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "34",
+      "doi": "10.1007/s00442-021-05071-x",
+      "year": "2022",
+      "records": [
+        "https://europepmc.org/article/MED/34773161",
+        "https://openalex.org/W3213273083"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2022 differs from indexed year(s) 2021. Check online and print dates.",
+          "url": "https://openalex.org/W3213273083"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "35",
+      "doi": "10.1073/pnas.2322347121",
+      "year": "2024",
+      "records": [
+        "https://europepmc.org/article/MED/39527750",
+        "https://openalex.org/W4404236584"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "36",
+      "doi": "10.1111/een.12317",
+      "year": "2016",
+      "records": [
+        "https://openalex.org/W2339754276"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "37",
+      "doi": "10.1016/j.actao.2018.11.001",
+      "year": "2018",
+      "records": [
+        "https://openalex.org/W2900540166"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "38",
+      "doi": "10.1016/j.jep.2007.03.014",
+      "year": "2007",
+      "records": [
+        "https://europepmc.org/article/MED/17459621",
+        "https://openalex.org/W2045897085"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "39",
+      "doi": "",
+      "year": "2007",
+      "records": [],
+      "flags": [
+        {
+          "category": "Existence",
+          "level": "unknown",
+          "detail": "Unresolved. Request a source or search another index before considering fabrication.",
+          "url": "https://scholar.google.com/scholar?q=Sistema+reprodutivo+e+poliniza%C3%A7%C3%A3o+de+Byrsonima+intermedia+A.+Juss.+%28Malpighiaceae%29+em+Mato+Grosso+do+Sul%2C+Brasil"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "40",
+      "doi": "10.1590/s0102-33062006000300021",
+      "year": "2006",
+      "records": [
+        "https://openalex.org/W2136556088"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "41",
+      "doi": "10.1016/j.flora.2013.05.003",
+      "year": "2013",
+      "records": [
+        "https://openalex.org/W2073704919"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "42",
+      "doi": "",
+      "year": "2014",
+      "records": [],
+      "flags": [
+        {
+          "category": "Existence",
+          "level": "unknown",
+          "detail": "Unresolved. Request a source or search another index before considering fabrication.",
+          "url": "https://scholar.google.com/scholar?q=Reproductive+biology+and+pollination+of+two+species+of+Byrsonima+Kunth+in+a+Cerrado+fragment+in+Central+Brazil"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "43",
+      "doi": "",
+      "year": "2002",
+      "records": [],
+      "flags": [
+        {
+          "category": "Existence",
+          "level": "unknown",
+          "detail": "Unresolved. Request a source or search another index before considering fabrication.",
+          "url": "https://scholar.google.com/scholar?q=43.+Silveira+F.A.+Melo+G.A.R.+Almeida+E.A.B.+Abelhas+Brasileiras%3A+Sistem%C3%A1tica+e+Identifica%C3%A7%C3%A3o+Funda%C3%A7%C3%A3o+Arauc%C3%A1ria+Belo+Horizonte%2C+Brazil+2002"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "44",
+      "doi": "",
+      "year": "2013",
+      "records": [],
+      "flags": [
+        {
+          "category": "Existence",
+          "level": "unknown",
+          "detail": "Unresolved. Request a source or search another index before considering fabrication.",
+          "url": "https://scholar.google.com/scholar?q=44.+Oliveira+F.F.+Richers+B.T.T.+Silva+J.R.+Farias+R.C.+Matos+T.A.L.+Guia+Ilustrado+das+Abelhas+Sem-Ferr%C3%A3o+das+Reservas+Aman%C3%A3+e+Mamirau%C3%A1%2C+Brasil+%28Hyme"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "45",
+      "doi": "",
+      "year": "1993",
+      "records": [],
+      "flags": [
+        {
+          "category": "Existence",
+          "level": "unknown",
+          "detail": "Unresolved. Request a source or search another index before considering fabrication.",
+          "url": "https://scholar.google.com/scholar?q=45.+Kearns+C.A.+Inouye+D.+Techniques+for+Pollination+Biologists+University+Press+of+Colorado+Niwot%2C+CO%2C+USA+1993"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "46",
+      "doi": "",
+      "year": "2008",
+      "records": [],
+      "flags": [
+        {
+          "category": "Existence",
+          "level": "unknown",
+          "detail": "Unresolved. Request a source or search another index before considering fabrication.",
+          "url": "https://scholar.google.com/scholar?q=Introducing+the+bipartite+package%3A+Analysing+ecological+networks"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "47",
+      "doi": "10.2174/1874213000902010007",
+      "year": "2009",
+      "records": [
+        "https://openalex.org/W2156239678"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "48",
+      "doi": "10.1186/1472-6785-6-9",
+      "year": "2006",
+      "records": [
+        "https://europepmc.org/article/MED/16907983",
+        "https://openalex.org/W1486057548"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "49",
+      "doi": "10.1890/07-2121.1",
+      "year": "2008",
+      "records": [
+        "https://europepmc.org/article/MED/19137945",
+        "https://openalex.org/W2131684612"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "50",
+      "doi": "10.2307/2346669",
+      "year": "1981",
+      "records": [
+        "https://openalex.org/W2801358783"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "51",
+      "doi": "10.1046/j.1461-0248.2003.00403.x",
+      "year": "2003",
+      "records": [
+        "https://openalex.org/W2096871615"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2003 differs from indexed year(s) 2002. Check online and print dates.",
+          "url": "https://openalex.org/W2096871615"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "52",
+      "doi": "",
+      "year": "",
+      "records": [],
+      "flags": [
+        {
+          "category": "Recovery",
+          "level": "check",
+          "detail": "Check the issuing institution or catalogue for this source. A missing DOI is inconclusive.",
+          "url": "https://search.worldcat.org/search?q=DHARMa%3A+Residual+Diagnostics+for+Hierarchical+%28Multi-Level%2FMixed%29+Regression+Models+%28Version+0.4.1%29+%5BR+Package%5D"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "53",
+      "doi": "",
+      "year": "",
+      "records": [],
+      "flags": [
+        {
+          "category": "Recovery",
+          "level": "check",
+          "detail": "Check the issuing institution or catalogue for this source. A missing DOI is inconclusive.",
+          "url": "https://search.worldcat.org/search?q=Estimated+Marginal+Means%2C+Aka+Least-Squares+Means+%28emmeans%29"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "54",
+      "doi": "10.1590/s0102-33062000000300011",
+      "year": "2000",
+      "records": [
+        "https://openalex.org/W2126593514"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "55",
+      "doi": "10.1007/s00360-013-0760-5",
+      "year": "2013",
+      "records": [
+        "https://europepmc.org/article/MED/23653068",
+        "https://openalex.org/W1984273730"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "56",
+      "doi": "10.1111/geb.12286",
+      "year": "2015",
+      "records": [
+        "https://openalex.org/W1952998399"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "57",
+      "doi": "10.1038/s41558-025-02248-7",
+      "year": "2025",
+      "records": [
+        "https://openalex.org/W4407813513"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "58",
+      "doi": "10.1016/j.envexpbot.2010.02.007",
+      "year": "2010",
+      "records": [
+        "https://openalex.org/W2004577908"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "59",
+      "doi": "10.1016/j.envexpbot.2009.09.004",
+      "year": "2010",
+      "records": [
+        "https://openalex.org/W2049752266"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2010 differs from indexed year(s) 2009. Check online and print dates.",
+          "url": "https://openalex.org/W2049752266"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "60",
+      "doi": "10.1016/j.flora.2023.152350",
+      "year": "2023",
+      "records": [
+        "https://openalex.org/W4385156531"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "61",
+      "doi": "10.1016/j.flora.2022.152208",
+      "year": "2023",
+      "records": [
+        "https://openalex.org/W4311969083"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2023 differs from indexed year(s) 2022. Check online and print dates.",
+          "url": "https://openalex.org/W4311969083"
+        },
+        {
+          "category": "Metadata",
+          "level": "notice",
+          "detail": "Publisher finding for the earlier reference number. Compare versions before assigning it to the current entry.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12525550/"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "62",
+      "doi": "10.1006/anbo.2000.1352",
+      "year": "2001",
+      "records": [
+        "https://openalex.org/W2154528924"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "63",
+      "doi": "10.1016/j.jaridenv.2016.06.010",
+      "year": "2016",
+      "records": [
+        "https://openalex.org/W2471907127"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "64",
+      "doi": "10.1016/j.sajb.2012.07.008",
+      "year": "2012",
+      "records": [
+        "https://openalex.org/W2087100737"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "65",
+      "doi": "10.1111/gcb.13865",
+      "year": "2018",
+      "records": [
+        "https://europepmc.org/article/MED/28805338",
+        "https://openalex.org/W2749311002"
+      ],
+      "flags": [
+        {
+          "category": "Relevance",
+          "level": "check",
+          "detail": "No abstract match for 40%. Inspect the full source and citation scope. This does not establish an unsupported claim.",
+          "url": "https://europepmc.org/article/MED/28805338"
+        },
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2018 differs from indexed year(s) 2017. Check online and print dates.",
+          "url": "https://openalex.org/W2749311002"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "66",
+      "doi": "10.1007/s11258-024-01410-z",
+      "year": "2024",
+      "records": [
+        "https://openalex.org/W4393180856"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "67",
+      "doi": "10.1590/1676-0611-bn-2017-0333",
+      "year": "2019",
+      "records": [
+        "https://openalex.org/W2930009300"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "68",
+      "doi": "10.1371/journal.pone.0137198",
+      "year": "2015",
+      "records": [
+        "https://europepmc.org/article/MED/26356234",
+        "https://openalex.org/W1638848881"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "69",
+      "doi": "10.1073/pnas.1633576100",
+      "year": "2003",
+      "records": [
+        "https://europepmc.org/article/MED/12881488",
+        "https://openalex.org/W2168793216"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "70",
+      "doi": "10.3389/fevo.2022.1012809",
+      "year": "2022",
+      "records": [
+        "https://openalex.org/W4309848906"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "71",
+      "doi": "10.1007/s11258-016-0695-5",
+      "year": "2017",
+      "records": [
+        "https://openalex.org/W2562621152"
+      ],
+      "flags": [
+        {
+          "category": "Metadata",
+          "level": "check",
+          "detail": "Year 2017 differs from indexed year(s) 2016. Check online and print dates.",
+          "url": "https://openalex.org/W2562621152"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "number": "72",
+      "doi": "10.1890/02-0136",
+      "year": "2003",
+      "records": [
+        "https://openalex.org/W2115917695"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "73",
+      "doi": "10.1016/j.flora.2021.151869",
+      "year": "2021",
+      "records": [
+        "https://openalex.org/W3173638619"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "74",
+      "doi": "10.1002/ece3.11094",
+      "year": "2024",
+      "records": [
+        "https://europepmc.org/article/MED/38476698",
+        "https://openalex.org/W4392712155"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "75",
+      "doi": "10.1111/1365-2664.12670",
+      "year": "2016",
+      "records": [
+        "https://openalex.org/W2334859685"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "76",
+      "doi": "10.1007/s11258-017-0768-0",
+      "year": "2017",
+      "records": [
+        "https://openalex.org/W2753367099"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "77",
+      "doi": "10.1007/s00442-016-3733-z",
+      "year": "2016",
+      "records": [
+        "https://europepmc.org/article/MED/27665544",
+        "https://openalex.org/W2521993810"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "78",
+      "doi": "10.1016/j.ppees.2025.125885",
+      "year": "2025",
+      "records": [
+        "https://openalex.org/W4411048683"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "79",
+      "doi": "10.1111/j.1096-3642.2010.00678.x",
+      "year": "2011",
+      "records": [
+        "https://openalex.org/W1517338297"
+      ],
+      "flags": [],
+      "limitations": []
+    },
+    {
+      "number": "80",
+      "doi": "10.1029/2020rg000726",
+      "year": "2022",
+      "records": [
+        "https://openalex.org/W4223653531"
+      ],
+      "flags": [],
+      "limitations": []
+    }
+  ]
+}
